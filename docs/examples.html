@@ -437,6 +437,26 @@ const dy = sY.sample(xi * 0.9 + zi * 0.6, t);</code></pre>
     </div>
   </section>
 
+  <section id="standing-weave" class="section">
+    <div class="section-header">
+      <div class="section-tag">Two opposite waves</div>
+      <h2>Standing <span class="accent">Weave</span></h2>
+      <p class="section-desc">One wave travels. Two opposite waves form a standing weave with fixed nodes.</p>
+    </div>
+    <div class="ex-preview">
+      <div data-standing-weave class="ex-canvas"></div>
+      <div data-weave-controls class="shift-controls">
+        <label>Motion <select aria-label="Weave motion"><option value="standing">Standing</option><option value="traveling">Traveling</option></select></label>
+        <button type="button" class="guide-chip" aria-pressed="false">Pause</button>
+      </div>
+      <pre class="ex-code-block"><code class="language-javascript">const t = millis() / 1000;
+const forward = Waves.wave(x + t, 'classic sine');
+const backward = Waves.wave(x - t, 'classic sine');
+const standing = (forward + backward) / 2;</code></pre>
+      <div class="ex-links"><a class="ex-full-link" href="../examples/standing_weave/">Full example &amp; code &#8594;</a></div>
+    </div>
+  </section>
+
   <section id="added-waves" class="section">
     <div class="section-header">
       <div class="section-tag">Waves.wave(...) + Waves.wave(...)</div>
@@ -457,6 +477,7 @@ const dy = sY.sample(xi * 0.9 + zi * 0.6, t);</code></pre>
   <script src="https://cdn.jsdelivr.net/npm/p5@2.2.2/lib/p5.js"></script>
   <script src="../p5.waves.js"></script>
   <script src="../examples/added_waves/sketch.js"></script>
+  <script src="../examples/standing_weave/sketch.js"></script>
   <script>
   function cw(id) { return document.getElementById(id).offsetWidth || 320; }
   function rw() { return Math.floor(Math.random() * Waves.count); }

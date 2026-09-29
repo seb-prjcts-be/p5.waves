@@ -211,6 +211,8 @@ Every periodic wave has a measured period listed on the [Waves page](https://seb
 
 ## Examples
 
+- `standing_weave` - two opposite traveling waves form a standing weave; switch between traveling and standing motion
+
 - `added_waves` - three waves added together, each with its own scale, strength and speed
 
 - `wave_shift` - auto-cycling wave formulas

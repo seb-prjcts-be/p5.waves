@@ -251,6 +251,23 @@ wy += yS.sample(t * 2.1 + phase, t);</code></div>
     </div>
   </section>
 
+  <!-- STANDING WEAVE -->
+  <section id="standing-weave" class="section">
+    <div class="section-header">
+      <div class="section-tag">Two opposite waves</div>
+      <h2>Standing <span class="accent">Weave</span></h2>
+      <p class="section-desc">One wave travels. Two opposite waves form a standing weave with fixed nodes.</p>
+    </div>
+    <div class="ex-preview">
+      <div data-standing-weave class="ex-canvas"></div>
+      <div data-weave-controls class="shift-controls">
+        <label>Motion <select aria-label="Weave motion"><option value="standing">Standing</option><option value="traveling">Traveling</option></select></label>
+        <button type="button" class="guide-chip" aria-pressed="false">Pause</button>
+      </div>
+      <div class="ex-links"><a class="ex-full-link" href="examples/standing_weave/">Full example &amp; code &#8594;</a></div>
+    </div>
+  </section>
+
   <!-- ADDED WAVES -->
   <section id="added-waves" class="section">
     <div class="section-header">
@@ -314,5 +331,6 @@ function draw() {
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
   <script src="docs/sketch.js"></script>
   <script src="examples/added_waves/sketch.js"></script>
+  <script src="examples/standing_weave/sketch.js"></script>
 </body>
 </html>

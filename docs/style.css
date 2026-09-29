@@ -686,6 +686,9 @@ section[id] {
 
 .ex-canvas { overflow: hidden; background: var(--bg); border: 1px solid var(--border-mid); width: 100%; }
 .ex-canvas canvas { display: block !important; width: 100% !important; }
+[data-standing-weave] { background: rgb(245, 245, 245); aspect-ratio: 1; }
+[data-weave-controls] { margin-top: 1rem; align-items: center; }
+[data-weave-controls] select { font: inherit; padding: 0.4rem; }
 .section-dark .ex-canvas { background: var(--bg2); }
 
 /* ── DEEP GUIDE PAGE (Curation Engine) ── */

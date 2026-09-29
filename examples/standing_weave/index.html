@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Standing Weave | p5.waves examples</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../docs/style.css">
+</head>
+<body>
+  <nav id="navbar">
+    <a class="nav-logo" href="../../index.html">p5.waves</a>
+    <ul class="nav-links">
+      <li><a href="../../index.html#standing-weave">Showcase</a></li>
+      <li><a href="../../docs/examples.html">Examples</a></li>
+      <li><a href="../../docs/guide.html#standing-weave">Guide</a></li>
+    </ul>
+  </nav>
+  <main class="section">
+    <div class="section-header">
+      <div class="section-tag">Two opposite waves</div>
+      <h1>Standing Weave</h1>
+      <p class="section-desc">One wave travels. Two opposite waves form a standing weave with fixed nodes.</p>
+    </div>
+    <div class="ex-preview">
+      <div data-standing-weave class="ex-canvas"></div>
+      <div data-weave-controls class="shift-controls">
+        <label>Motion <select aria-label="Weave motion"><option value="standing">Standing</option><option value="traveling">Traveling</option></select></label>
+        <button type="button" class="guide-chip" aria-pressed="false">Pause</button>
+      </div>
+      <pre class="ex-code-block"><code>const t = millis() / 1000;
+const forward = Waves.wave(x + t, 'classic sine');
+const backward = Waves.wave(x - t, 'classic sine');
+const standing = (forward + backward) / 2;</code></pre>
+      <p>The animation begins with classic sine, then morphs through sine, bumpy sine, wobble sine and spike sine in a 30-second cycle. The lighter lines have a quarter-cycle offset. Black points mark shared nodes in standing mode.</p>
+      <p>The five shapes are a selection for this sketch, not a new library group. Other wave formulas need not preserve the same nodes.</p>
+      <p>Load p5.js and p5.waves, then use the canvas and controls markup from this page with <code>sketch.js</code>. The shared sketch uses a separate p5 instance so it can also run beside other sketches in the showcase and gallery.</p>
+      <div class="ex-links"><a class="ex-full-link" href="sketch.js" download>Download sketch.js</a></div>
+      <details>
+        <summary>Full sketch.js</summary>
+        <pre class="ex-code-block"><code id="source-code">Loading source…</code></pre>
+      </details>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.2.2/lib/p5.js"></script>
+  <script src="../../p5.waves.js"></script>
+  <script src="sketch.js"></script>
+  <script>
+    fetch('sketch.js').then(function(response) {
+      if (!response.ok) throw new Error('Source unavailable');
+      return response.text();
+    }).then(function(source) {
+      document.getElementById('source-code').textContent = source;
+    }).catch(function() {
+      document.getElementById('source-code').textContent = 'Use Download sketch.js to read the source.';
+    });
+  </script>
+</body>
+</html>

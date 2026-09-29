@@ -211,6 +211,8 @@ Elke periodieke golf heeft een gemeten periode op de [Waves-pagina](https://seb-
 
 ## Voorbeelden
 
+- `standing_weave` - twee tegengesteld lopende golven vormen een staand weefsel; wissel tussen lopende en staande beweging
+
 - `added_waves` - drie golven opgeteld, elk met een eigen schaal, sterkte en snelheid
 
 - `wave_shift` - auto-wisselende golfformules

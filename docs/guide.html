@@ -395,6 +395,9 @@ function draw() {
 
 
     <!-- ═══════════════════════════════════ ADDED WAVES -->
+    <h2 id="standing-weave">Standing Weave - Opposite Directions</h2>
+    <p>Sample the same wave at <code>x + t</code> and <code>x - t</code>, then average the two numbers. A single sample travels; the pair can form a standing pattern. <a href="../examples/standing_weave/">Standing Weave</a> demonstrates both with five existing formulas selected for shared fixed nodes: classic sine, sine, bumpy sine, wobble sine and spike sine. Its phase-offset lines and black markers belong to the sketch; no new library option is needed. Other formulas need not preserve these nodes.</p>
+
     <h2 id="added-waves">Added Waves - Add Their Outputs</h2>
     <p><code>Waves.wave(...) + Waves.wave(...)</code>. Each call returns a number. Add them to combine a broad wave with smaller ripples. Each wave keeps its own scale, strength and speed.</p>
     <pre class="code-block"><code class="language-javascript">function setup() {
