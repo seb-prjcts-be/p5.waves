@@ -4,6 +4,10 @@
 
 35 wave shapes for p5.js. One function call, one number back.
 
+**[Made something with p5.waves? Show me.](https://github.com/seb-prjcts-be/p5.waves/discussions/categories/show-and-tell)** A sketch link, screenshot, or unfinished experiment is welcome. You can also tell me where you got stuck.
+
+If p5.waves is useful to you, a [GitHub star](https://github.com/seb-prjcts-be/p5.waves) is appreciated.
+
 **Optimized for p5.js 2.x** (tested with 2.2.2). Also works with p5.js 1.x.
 
 **CSP-safe.** The library contains no `eval` or `new Function`, so it runs under a strict Content-Security-Policy without `'unsafe-eval'`.

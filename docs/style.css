@@ -194,6 +194,47 @@ h1, h2, h3, .nav-logo, .stat-num, .cta-btn, .hero-badge {
 
 .cta-btn:hover { background: #333; }
 
+.section.community-section {
+  padding: 4rem 2rem;
+}
+
+.community-section .section-header {
+  margin-bottom: 1.5rem;
+}
+
+.community-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.community-note {
+  margin: 1.25rem auto 0;
+  padding: 0 1rem;
+  max-width: 620px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.community-note a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.community-note a:hover {
+  color: #000;
+}
+
+.community-note a:focus-visible,
+.community-links a:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
 /* ── SECTIONS ── */
 .section {
   padding: 6rem 2rem;

@@ -4,6 +4,10 @@
 
 35 golfvormen voor p5.js. Eén functie-aanroep, één getal terug.
 
+**[Iets gemaakt met p5.waves? Laat het zien.](https://github.com/seb-prjcts-be/p5.waves/discussions/categories/show-and-tell)** Een sketchlink, screenshot of onafgewerkt experiment is welkom. Vertel gerust ook waar je vastloopt.
+
+Heb je iets aan p5.waves? Een [ster op GitHub](https://github.com/seb-prjcts-be/p5.waves) wordt gewaardeerd.
+
 **Geoptimaliseerd voor p5.js 2.x** (getest met 2.2.2). Werkt ook met p5.js 1.x.
 
 **CSP-veilig.** De library bevat geen `eval` of `new Function` en draait dus onder een strikte Content-Security-Policy zonder `'unsafe-eval'`.
