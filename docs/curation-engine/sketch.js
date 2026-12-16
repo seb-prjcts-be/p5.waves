@@ -26,7 +26,7 @@ const WAVE_COPY = [
   {
     kicker: 'group: all',
     title: 'all',
-    body: 'The full 34-shape catalogue stays in play.'
+    body: 'The full 35-shape catalogue stays in play.'
   },
   {
     kicker: 'group: array',
